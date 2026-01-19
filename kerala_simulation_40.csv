@@ -1,0 +1,16 @@
+District,Children_Enrolled,Simulated_Biometric_Updates,Gap_Percentage,Risk_Level
+Alappuzha,1,0,100.0,High Risk
+Ernakulam,2,0,100.0,High Risk
+Idukki,1,0,100.0,High Risk
+Kannur,6,2,66.67,Medium Risk
+Kasaragod,3,1,66.67,Medium Risk
+Kasargod,1,0,100.0,High Risk
+Kollam,2,0,100.0,High Risk
+Kottayam,1,0,100.0,High Risk
+Kozhikode,4,1,75.0,High Risk
+Malappuram,3,1,66.67,Medium Risk
+Palakkad,1,0,100.0,High Risk
+Pathanamthitta,2,0,100.0,High Risk
+Thiruvananthapuram,1,0,100.0,High Risk
+Thrissur,1,0,100.0,High Risk
+Wayanad,4,1,75.0,High Risk
